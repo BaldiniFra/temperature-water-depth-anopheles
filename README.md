@@ -18,4 +18,4 @@ R Scripts
 
 | Script | Purpose |
 |--------|--------|
-| ` Temperature_depth_script.R` | Performs analyses on ` HPLarvae.csv,  HPAdult.csv and Incubator temperatures.csv |
+| ` Temperature_depth_script.R` | Performs analyses on HPLarvae.csv,  HPAdult.csv and Incubator temperatures.csv |
