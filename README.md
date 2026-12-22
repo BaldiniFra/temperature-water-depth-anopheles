@@ -1,5 +1,5 @@
 # temperature-water-depth-anopheles
-Data and code for: The effects of temperature and water depth on life-history traits in Anopheles mosquitoes
+Data and code for: The effects of temperature and variation in water depth and surface area on life-history traits in Anopheles mosquitoes 
 
 Contents
 
@@ -12,9 +12,10 @@ Datasets
 |----------|-------------|
 | ` HPLarvae.csv` | Raw sequence data from larvae |
 | ` HPAdult.csv` | Raw sequence data from adults |
+| ` Incubator temperatures.csv` | Raw sequence data from temperature series |
 
 R Scripts
 
 | Script | Purpose |
 |--------|--------|
-| ` HP r script.R` | Performs analyses on ` HPLarvae.csv and HPAdult.csv |
+| ` Temperature_depth_script.R` | Performs analyses on ` HPLarvae.csv,  HPAdult.csv and Incubator temperatures.csv |
